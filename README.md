@@ -14,6 +14,8 @@ FractiSI continues the prior FractiAI research ecosystem, with an emphasis on sh
 
 ## Long-horizon execution
 
+Start with [the dispatch playbook](DISPATCH.md) and [agent instructions](AGENTS.md). Use the repository’s shared work-order template for public tasks; maintain non-public work in access-controlled repositories.
+
 Use [Issues](https://github.com/FractiSI/FractiSI/issues) as the durable work queue. One issue per outcome; use child issues for independent implementation, evaluation, documentation or review. Link relevant repositories rather than duplicating work.
 
 | State | Evidence required |
